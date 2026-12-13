@@ -32,25 +32,40 @@
 
 <br />
 
-const wahidun = {
-  role: "Software Engineer • Full-Stack Developer",
-  building: [
-    "Scalable Web Platforms",
-    "Distributed Backends",
-    "Security Tooling for Autonomous Agent Runtimes",
-  ],
-  principles: [
-    "End-to-End Type Safety",
-    "Clean Architecture",
-    "Deterministic Engineering",
-  ],
-  stack: {
-    languages: ["TypeScript", "JavaScript", "Python", "PHP"],
-    frontend: ["React", "Next.js", "Tailwind CSS"],
-    backend: ["Node.js", "NestJS", "Express", "Laravel", "MySQL" "PostgreSQL", "Prisma"],
-    tools: ["Git", "Postman", "VS Code"],
-  },
-} as const;
+<div align="center">
+
+### Software Engineer • Full-Stack Developer
+
+</div>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Currently Building</h4>
+      <ul>
+        <li>Scalable Web Platforms</li>
+        <li>Distributed Backends</li>
+        <li>Security Tooling for Autonomous Agent Runtimes</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Engineering Principles</h4>
+      <ul>
+        <li>End-to-End Type Safety</li>
+        <li>Clean Architecture</li>
+        <li>Deterministic Engineering</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+<br />
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,php,react,nextjs,tailwind,nodejs,nestjs,express,laravel,postgres,mysql,prisma,git,postman,vscode&perline=9&theme=dark" alt="Tech Stack" />
+
+</div>
 
 
 <br />
