@@ -63,8 +63,6 @@
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,php,react,nextjs,tailwind,nodejs,nestjs,express,laravel,postgres,mysql,prisma,git,postman,vscode&perline=9&theme=dark" alt="Tech Stack" />
-
 </div>
 
 
